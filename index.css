@@ -1,0 +1,88 @@
+:root {
+    --cor-principal: #e91e63;
+    --cor-suave: #fce4ec;
+    --fundo-gradiente: linear-gradient(135deg, #fff5f8 0%, #ffe0e9 100%);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: var(--fundo-gradiente);
+    font-family: 'Poppins', sans-serif;
+    color: #4a148c;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-top: 140px;
+}
+
+.topo-site {
+    width: 100%; height: 120px;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex; align-items: center; justify-content: center;
+    position: fixed; top: 0; z-index: 1000;
+    box-shadow: 0 4px 15px rgba(233, 30, 99, 0.1);
+}
+
+.logo-dia { font-family: 'Lobster Two', cursive; font-size: 2.2rem; color: var(--cor-principal); text-align: center; }
+.sub-header { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: #880e4f; text-align: center; }
+
+.album-container { display: flex; flex-direction: column; align-items: center; padding: 20px; }
+#frase { font-family: 'Lobster Two', cursive; font-size: 2rem; margin-bottom: 30px; text-align: center; color: var(--cor-principal); }
+
+.moldura-wrapper { position: relative; margin-bottom: 40px; text-align: center; }
+.clipe {
+    position: absolute; top: -15px; left: 50%; transform: translateX(-50%);
+    width: 40px; height: 40px; background: #bdc3c7; border-radius: 50%;
+    z-index: 5; border: 4px solid #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.photo-container {
+    background: white; padding: 15px 15px 60px 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border-radius: 5px; transform: rotate(1deg);
+}
+
+#imagem { width: 100%; max-width: 400px; aspect-ratio: 1/1; object-fit: cover; cursor: pointer; transition: 0.4s ease; }
+
+.contador-fotos { margin-top: 15px; font-weight: 600; color: var(--cor-principal); }
+.legenda-clique { font-size: 0.8rem; opacity: 0.6; margin-top: 5px; }
+
+.carta-mae {
+    background: #fff; width: 95%; max-width: 700px; padding: 40px;
+    border-radius: 20px; position: relative;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.02); margin-bottom: 60px;
+}
+
+.selo {
+    position: absolute; top: -15px; right: 20px;
+    background: var(--cor-principal); color: white;
+    padding: 8px 18px; border-radius: 20px; font-weight: bold;
+}
+
+.texto-carta p { margin-bottom: 20px; line-height: 1.8; font-size: 1.1rem; }
+.final-amor { font-family: 'Lobster Two', cursive; font-size: 1.8rem; color: var(--cor-principal); text-align: center; }
+
+.player-musica { position: fixed; bottom: 30px; right: 30px; z-index: 2000; }
+.botao-musica {
+    display: flex; align-items: center; gap: 10px; padding: 12px 20px;
+    background: white; border: 2px solid var(--cor-suave); border-radius: 50px; cursor: pointer; transition: 0.3s;
+}
+
+.escondido { display: none; }
+.tocando { animation: pulso 2s infinite; border-color: var(--cor-principal); }
+
+@keyframes pulso {
+    0% { box-shadow: 0 0 0 0 rgba(233, 30, 99, 0.4); }
+    70% { box-shadow: 0 0 0 15px rgba(233, 30, 99, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(233, 30, 99, 0); }
+}
+
+.rodape { padding: 30px; text-align: center; color: #ad1457; font-style: italic; border-top: 1px solid rgba(233, 30, 99, 0.1); margin-top: auto; }
+
+@media (max-width: 600px) {
+    .logo-dia { font-size: 1.6rem; }
+    .texto-botao { display: none; }
+    #imagem { max-width: 300px; }
+}

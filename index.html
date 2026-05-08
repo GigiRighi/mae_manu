@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De: Manu | Para: Mamãe ❤️</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="topo-site">
+        <div class="header-content">
+            <span class="logo-dia">Feliz Dia das Mães! ❤️</span>
+            <p class="sub-header">Com todo o amor, sua Manuzinha</p>
+        </div>
+    </header>
+
+    <main class="album-container">
+        <h1 id="frase">Nossas melhores memórias...</h1>
+        
+        <div class="moldura-wrapper">
+            <div class="clipe"></div>
+            <div class="photo-container">
+                <img src="" id="imagem" alt="Foto da Manu com a mamãe" onclick="proximaFoto()">
+            </div>
+            <div class="contador-fotos"><span id="num-atual">1</span> / 27</div>
+            <p class="legenda-clique">Toque na foto para ver o próximo momento ✨</p>
+        </div>
+
+        <article class="carta-mae">
+            <div class="selo">Para Você</div>
+            <h2>Mãe, você é meu tudo!</h2>
+            <div class="texto-carta">
+                <p>Mãe, preparei esse cantinho especial com 27 momentos nossos para te mostrar o quanto eu te amo e o quanto sou grata por ter você na minha vida.</p>
+                
+                <p>Cada foto dessa representa um pedacinho da nossa história. Obrigada por ser minha melhor amiga, por me ensinar tanto e por estar sempre ao meu lado, cuidando de mim com tanto carinho.</p>
+                
+                <p>Você é meu maior exemplo de força e amor. Espero que goste dessa surpresa tanto quanto eu gostei de escolher cada detalhe para você!</p>
+                
+                <p class="final-amor">Te amo infinitamente!<br>Com amor, Manu ❤️</p>
+            </div>
+        </article>
+    </main>
+
+    <div class="player-musica">
+        <button id="btnMusica" class="botao-musica" onclick="toggleMusica()">
+            <div class="icones-wrapper">
+                <span id="icone-play">🎵</span>
+                <span id="icone-pause" class="escondido">⏸️</span>
+            </div>
+            <span class="texto-botao">Nossa Música</span>
+        </button>
+    </div>
+
+    <audio id="musicaFundo" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <footer class="rodape">
+        Feito com todo amor para você!!
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
